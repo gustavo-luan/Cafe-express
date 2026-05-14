@@ -22,7 +22,12 @@ public class ItemPedido {
         this.produto = produto;
         this.quantidade = quantidade;      
    }
-    public double CalcularSubToal () {
+    
+   /**
+    * Calcula o valor total deste item (preço * quantidade).
+    * @return o subtotal calculado.
+    */
+    public double CalcularSubTotal () {
         return produto.getvalorUnitario() * quantidade;
       
     }
